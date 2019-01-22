@@ -174,5 +174,5 @@ public var exportedImage: UIImage?
 
 ```Swift
 let v: UIView = ... 
-let image: UIImage = v.meo.exportedImage****
+let image: UIImage = v.meo.exportedImage
 ```
