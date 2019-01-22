@@ -34,7 +34,7 @@ Storyboard内のViewControllerを指定するID．nilの場合は呼び出した
 
 StoryboardからViewControllerを生成するのが多いときに便利
 
-```
+```Swift
 let vc = SampleViewController.instantiate()
 ```
 

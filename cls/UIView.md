@@ -3,7 +3,7 @@
 - [instantiate(nibName:)](UIView#instantiatenibName)
 - [meo.viewController](UIView#meoviewController)
 - [meo.autolayoutSize(fixedWidth:)](UIView#meoautolayoutSizefixedWidth)
-- [meo.addAndFitSubview(_ view:UIView)](UIView#meoaddAndFitSubviewviewUIView)
+- [meo.addAndFitSubview(_ view:UIView)](UIView#addandfitsubview_-viewuiview)
 - [meo.setBackgroundImage(image:UIImage)](UIView#meosetBackgroundImageimage))
 - [meo.exportedImage](UIView#meoexportedImage)
 
