@@ -38,14 +38,14 @@ StoryboardからViewControllerを生成するのが多いときに便利
 let vc = SampleViewController.instantiate()
 ```
 
-# topLayerViewController()
+# forefront()
 
 現在表示されてるViewControllerの中でも最も手前にあるViewControllerを取得する
 
 ## Declaration
 
 ```Swift
-static func topLayerViewController() -> UIViewController?
+static func forefront() -> UIViewController?
 ```
 
 ## Parameters
